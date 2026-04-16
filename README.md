@@ -62,9 +62,31 @@ The entire system is built on the mathematical principle that optimal consciousn
 
 ### Core Skills (`agent-skills/`)
 
+**Foundation Skills:**
 - **`systematic-debugging.md`**: Root cause investigation methodology
 - **`test-driven-development.md`**: TDD workflow and quality gates
 - **`frontend-design.md`**: Production-grade UI creation standards
+- **`repository-management.md`**: Systematic codebase organization with intent-driven structure
+- **`technical-documentation.md`**: User-focused docs that developers actually use
+
+**Advanced Decision-Making & Governance:**
+- **`decision-architecture.md`**: Statistical decision frameworks with audit trails and governance controls
+- **`observability-engineering.md`**: Comprehensive system monitoring with structured logging and SLI/SLO tracking
+- **`regulatory-compliance.md`**: Systematic compliance design for regulated industries and government agencies
+
+**Research & Customer Excellence:**
+- **`research-integration.md`**: Ground implementations in published research with transparency about limitations
+- **`mathematical-modeling.md`**: Rigorous optimization theory and algorithmic foundations
+- **`customer-facing-prototypes.md`**: Compelling demos with validated numbers and professional execution
+
+**System Architecture & Operations:**
+- **`comprehensive-code-review.md`**: Multi-pass review strategy (architecture → implementation → security → testing)
+- **`performance-optimization.md`**: Systematic bottleneck identification with profiling and benchmarks
+- **`security-by-design.md`**: Defense-in-depth with threat modeling and secure patterns
+- **`api-design-patterns.md`**: Consistent REST/GraphQL with versioning and documentation
+- **`multi-agent-coordination.md`**: Agent collaboration patterns (hierarchical, peer-to-peer, pipeline)
+- **`configuration-management.md`**: Version-controlled configs with environment overrides
+- **`data-pipeline-design.md`**: Robust ETL/streaming with quality validation and monitoring
 
 ### Cursor Skills (`cursor-skills/`)
 
