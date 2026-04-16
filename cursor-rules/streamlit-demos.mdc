@@ -1,0 +1,32 @@
+---
+description: Streamlit-specific patterns for animated demo apps
+globs: "**/app_demo.py,**/*streamlit*"
+alwaysApply: false
+---
+
+# Streamlit Demo Patterns
+
+## Animation and widgets
+
+- Interactive widgets (st.slider, st.selectbox) and animation loops are mutually exclusive
+- During animation: use non-interactive HTML elements for progress display
+- When paused: show real widgets for scrubbing/interaction
+- Every widget interaction triggers a full script re-run — design around this
+
+## Rendering isolation
+
+- Wrap mode-specific content in st.empty() containers
+- Clear inactive slots on mode/scenario transitions to prevent stale elements
+- Scenario-specific chart types use dispatch (chart_type field), not conditional rendering within a single function
+
+## Visual hierarchy
+
+- The recommendation panel is the most important text on screen — give it the most distinct styling (larger font, coloured border, centred text)
+- Merge related information into single panels rather than splitting across multiple boxes
+- Information hierarchy must match visual hierarchy
+
+## Performance
+
+- Use @st.cache_resource for model loading
+- Use @st.cache_data for data processing
+- Suppress Matplotlib font warnings with matplotlib.set_loglevel("error")

@@ -1,0 +1,35 @@
+---
+description: Rules for grounding demos and models in published research
+globs: "**/docs/research-basis*,**/docs/*one-pager*"
+alwaysApply: false
+---
+
+# Research Grounding
+
+When building capabilities that cite research:
+
+## Alignment levels
+
+Classify every claim as one of:
+- **Directly validated**: A paper shows the same method on the same problem with comparable results
+- **Plausibly supported**: Papers validate the approach but not the specific numbers we claim
+- **Engineering contribution**: Our work, not yet published — disclose explicitly
+
+## Mandatory disclosures
+
+For each scenario or capability, document:
+- Which paper(s) validate it
+- Where our implementation **simplifies** vs the paper's finding
+- What the **Phase 2 path** is to close the gap
+
+## Structure
+
+Use scenario-level mapping (not capability-level). Each row should have a "Simplifications" column that is honest about gaps.
+
+Include a "Limitations and next steps" section that pre-empts smart questions from knowledgeable customers.
+
+## Citation hygiene
+
+- Every cited paper must be actually used, not just listed
+- If a paper's finding contradicts our approach, disclose it and explain why we simplified
+- Prefer showing weaknesses proactively over having a customer discover them

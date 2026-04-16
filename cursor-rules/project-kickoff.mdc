@@ -1,0 +1,29 @@
+---
+description: Process checklist for kicking off customer-facing demo or POC projects
+alwaysApply: true
+---
+
+# Project Kickoff Checklist
+
+When starting a new demo, POC, or customer-facing prototype, complete these before writing scenario code:
+
+## Pre-build (30 minutes)
+
+1. **Write the 3-sentence pitch**: What is the problem? What does it cost? What do we do about it?
+2. **Create numbers.md**: Every base number (volumes, costs, counts, rates) with its source document
+3. **List scenarios as one-liners**: Each scenario in one sentence — what decision it addresses, what the model does, what the dollar impact is
+4. **Identify research basis**: Which published papers validate each capability? Where are we simplifying?
+
+## Per-scenario (before coding each one)
+
+1. **Write the talk track**: What will the presenter say at each phase? What must be on screen?
+2. **Define the chart type**: What visual tells this story best?
+3. **List the numbers**: What dollar figures appear? Where do they come from?
+4. **Identify the "so what"**: Why should the customer care about this specific scenario?
+
+## Post-build (before presenting)
+
+1. **Run every scenario end-to-end**: Visual check for axis jumping, label overlap, missing legends, narrative-chart alignment
+2. **Reconcile numbers**: Cross-check every figure against external slides, proposals, or customer materials
+3. **Stress-test credibility**: For each claim, ask "what if the customer pushes back on this?" If no answer in 10 seconds, soften the claim or add a caveat
+4. **Tag the baseline**: git tag before the presentation so you can always get back

@@ -1,0 +1,46 @@
+---
+description: Process rules for building interactive demos and customer-facing prototypes
+globs: "**/app_demo.py,**/scenarios.yaml,**/docs/*talktrack*"
+alwaysApply: false
+---
+
+# Demo Build Process
+
+When building or modifying a demo, follow this order:
+
+## 1. Macro frame first (before any scenario code)
+
+Before building scenarios, establish:
+- The total addressable number (e.g. "$X waste across Y farms")
+- The 3-sentence executive summary: What (the problem), So What (the cost of inaction), Now What (the interventions)
+- A `numbers.md` with every base number and its source — pig count, cost/kg, farm count, plant capacity, etc.
+
+Every scenario must serve the macro frame. If it doesn't reduce the big number, it doesn't belong.
+
+## 2. Talk track before chart
+
+For each scenario, write the talk track bullet points BEFORE building the chart:
+- What is the presenter going to say at each phase?
+- What must be visible on the chart when they say it?
+- What is the dollar figure and where does it come from?
+
+The talk track becomes the spec. The chart implements it.
+
+## 3. Chart rules
+
+- Lock all axes from frame 1 (no auto-scaling during animation)
+- Every visual element must be in the legend or removed
+- Foreshadow key moments (faint markers that become bold)
+- Design annotations for readability at 3 metres
+- No emojis in Matplotlib text (use them only in HTML panels)
+- Test with the longest label text, not the shortest
+
+## 4. Verify after every change
+
+After any chart or narrative modification, run the affected scenario start-to-finish once. 60 seconds of visual check prevents a second round of the same feedback.
+
+## 5. Number traceability
+
+Every dollar figure must trace back to `numbers.md` or an explicit derivation in the code. If a customer asks "where does that number come from?" the answer must take under 10 seconds.
+
+Before any demo, reconcile all numbers against every external document the customer might reference.
