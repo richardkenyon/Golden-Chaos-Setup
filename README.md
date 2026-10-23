@@ -80,7 +80,8 @@ The entire system is built on the mathematical principle that optimal consciousn
 - **`customer-facing-prototypes.md`**: Compelling demos with validated numbers and professional execution
 
 **System Architecture & Operations:**
-- **`comprehensive-code-review.md`**: Multi-pass review strategy (architecture → implementation → security → testing)
+- **`intelligent-agentic-solution-patterns.md`** ⭐ **Golden asset** — Intelligent vs agentic fit, DRE/HITL, capability mesh, tiered governance, solution vs application (source: Intelligent/Agentic + Capability Mesh papers)
+- **`pacific-agentic-architecture.md`**: Production agentic API patterns (hexagonal, ReBAC, Azure)
 - **`performance-optimization.md`**: Systematic bottleneck identification with profiling and benchmarks
 - **`security-by-design.md`**: Defense-in-depth with threat modeling and secure patterns
 - **`api-design-patterns.md`**: Consistent REST/GraphQL with versioning and documentation
